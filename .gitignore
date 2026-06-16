@@ -1,0 +1,5 @@
+/target
+/.dev
+*.bak
+*.bak-*
+.DS_Store

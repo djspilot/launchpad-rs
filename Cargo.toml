@@ -1,0 +1,21 @@
+[package]
+name = "launchpad-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+
+[dependencies]
+midir     = "0.10"         # virtual MIDI source to Ableton + MK3 hardware (CoreMIDI on macOS)
+serde     = { version = "1", features = ["derive"] }
+toml      = "0.8"
+anyhow    = "1"            # error context across modules
+thiserror = "1"           # typed errors at module boundaries
+directories = "5"          # macOS config dir resolution for config.toml
+log       = "0.4"
+env_logger = "0.11"
+spin_sleep = "1.2"         # precise ~60fps frame pacing
+ctrlc     = "3"            # Ctrl-C handler for graceful shutdown
+rosc      = "0.10"         # OSC encode/decode for AbletonOSC session control
+
+[dev-dependencies]
+approx = "0.5"             # float-color assertions in effects tests
